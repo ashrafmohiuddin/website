@@ -1,12 +1,385 @@
 {
   "photos": [
     {
+      "filename": "ASH02346.jpg",
+      "title": "White Bengal Tiger",
+      "alt": "White Bengal tiger resting and looking ahead",
+      "category": "wildlife",
+      "tags": [
+        "tiger",
+        "wildlife",
+        "featured"
+      ]
+    },
+    {
+      "filename": "ASH02373.jpg",
+      "title": "White Bengal Tiger and Bengal Tiger",
+      "alt": "A white Bengal tiger and a Bengal tiger together",
+      "category": "wildlife",
+      "tags": [
+        "tiger",
+        "wildlife"
+      ]
+    },
+    {
+      "filename": "20211211_101627.jpg",
+      "title": "20211211 101627",
+      "alt": "20211211 101627",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20211211_182845.jpg",
+      "title": "20211211 182845",
+      "alt": "20211211 182845",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20211212_100019.jpg",
+      "title": "20211212 100019",
+      "alt": "20211212 100019",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20211212_123740.jpg",
+      "title": "20211212 123740",
+      "alt": "20211212 123740",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20211212_175127.jpg",
+      "title": "20211212 175127",
+      "alt": "20211212 175127",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20211212_180203.jpg",
+      "title": "Summer Beach Day at Goa",
+      "alt": "Summer beach day at Goa",
+      "category": "travel",
+      "tags": [
+        "beach",
+        "goa",
+        "travel"
+      ]
+    },
+    {
+      "filename": "20211214_160612-2.jpg",
+      "title": "20211214 160612 2",
+      "alt": "20211214 160612 2",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20211214_160612.jpg",
+      "title": "20211214 160612",
+      "alt": "20211214 160612",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20220314_173238.jpg",
+      "title": "20220314 173238",
+      "alt": "20220314 173238",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "20220427_200606.jpg",
+      "title": "20220427 200606",
+      "alt": "20220427 200606",
+      "category": "uncategorized",
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "filename": "ASH03049.jpg",
+      "title": "Wildlife Photography",
+      "alt": "Wildlife Photography",
+      "category": "wildlife",
+      "tags": [
+        "wildlife",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH03547-3.jpg",
+      "title": "Adventure Shot",
+      "alt": "Adventure Shot",
+      "category": "uncategorized",
+      "tags": [
+        "adventure"
+      ]
+    },
+    {
+      "filename": "ASH03620.jpg",
+      "title": "Scenic View",
+      "alt": "Scenic View",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH03648.jpg",
+      "title": "Nature Scene",
+      "alt": "Nature Scene",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH03655-crop.JPG",
+      "title": "Bike Riding Adventure",
+      "alt": "Triumph Speed 400 on an open road",
+      "category": "travel",
+      "tags": [
+        "bike",
+        "road",
+        "featured"
+      ]
+    },
+    {
+      "filename": "ASH03890.JPG",
+      "title": "Adventure Moment",
+      "alt": "Adventure Moment",
+      "category": "uncategorized",
+      "tags": [
+        "adventure"
+      ]
+    },
+    {
+      "filename": "ASH03963.JPG",
+      "title": "Scenic Landscape",
+      "alt": "Scenic Landscape",
+      "category": "landscape",
+      "tags": [
+        "landscape",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04012.JPG",
+      "title": "Wildlife Moment",
+      "alt": "Wildlife Moment",
+      "category": "wildlife",
+      "tags": [
+        "wildlife",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04151.JPG",
+      "title": "Nature Beauty",
+      "alt": "Nature Beauty",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04307.JPG",
+      "title": "Adventure Photography",
+      "alt": "Adventure Photography",
+      "category": "uncategorized",
+      "tags": [
+        "adventure"
+      ]
+    },
+    {
+      "filename": "ASH04692.jpg",
+      "title": "Landscape Photography",
+      "alt": "Landscape Photography",
+      "category": "landscape",
+      "tags": [
+        "landscape",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04718.JPG",
+      "title": "Nature Photography",
+      "alt": "Nature Photography",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04929.jpg",
+      "title": "Nature Photography",
+      "alt": "Nature Photography",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04955.jpg",
+      "title": "Wildlife Shot",
+      "alt": "Wildlife Shot",
+      "category": "wildlife",
+      "tags": [
+        "wildlife",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH04976.jpg",
+      "title": "Adventure Scene",
+      "alt": "Adventure Scene",
+      "category": "uncategorized",
+      "tags": [
+        "adventure"
+      ]
+    },
+    {
+      "filename": "ASH05056.jpg",
+      "title": "Landscape Shot",
+      "alt": "Landscape Shot",
+      "category": "landscape",
+      "tags": [
+        "landscape",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH05075.jpg",
+      "title": "Nature Scene",
+      "alt": "Nature Scene",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH05621-2.jpg",
+      "title": "Landscape View",
+      "alt": "Landscape View",
+      "category": "landscape",
+      "tags": [
+        "landscape",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH05626.jpg",
+      "title": "Nature Photography",
+      "alt": "Nature Photography",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH05835.jpg",
+      "title": "Adventure Shot",
+      "alt": "Adventure Shot",
+      "category": "uncategorized",
+      "tags": [
+        "adventure"
+      ]
+    },
+    {
+      "filename": "ASH06363.jpg",
+      "title": "Wildlife Photography",
+      "alt": "Wildlife Photography",
+      "category": "wildlife",
+      "tags": [
+        "wildlife",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH06431.jpg",
+      "title": "Nature Beauty",
+      "alt": "Nature Beauty",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH06438-2.jpg",
+      "title": "Landscape Photography",
+      "alt": "Landscape Photography",
+      "category": "landscape",
+      "tags": [
+        "landscape",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH06840.jpg",
+      "title": "Adventure Photography",
+      "alt": "Adventure Photography",
+      "category": "uncategorized",
+      "tags": [
+        "adventure"
+      ]
+    },
+    {
+      "filename": "ASH06899.jpg",
+      "title": "Nature Scene",
+      "alt": "Nature Scene",
+      "category": "uncategorized",
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH06941.jpg",
+      "title": "Wildlife Photography",
+      "alt": "Wildlife Photography",
+      "category": "wildlife",
+      "tags": [
+        "wildlife",
+        "nature"
+      ]
+    },
+    {
+      "filename": "ASH06964.jpg",
+      "title": "Landscape Shot",
+      "alt": "Landscape Shot",
+      "category": "landscape",
+      "tags": [
+        "landscape",
+        "nature"
+      ]
+    },
+    {
       "skip": true,
       "filename": "example-tiger.jpg",
       "title": "White Bengal Tiger",
       "alt": "White Bengal tiger looking ahead",
       "category": "wildlife",
-      "tags": ["nature", "wildlife", "portraits"]
+      "tags": [
+        "nature",
+        "wildlife",
+        "portraits"
+      ]
     },
     {
       "skip": true,
