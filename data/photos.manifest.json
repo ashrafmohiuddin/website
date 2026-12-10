@@ -1,6 +1,5 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-04",
+  "version": 2,
   "photos": [
     {
       "slug": "ash02346",
@@ -12,10 +11,10 @@
         "wildlife",
         "featured"
       ],
-      "filename": "ASH02346.jpg",
-      "previewSrc": "./images/low-res/ASH02346.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH02346.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH02346.jpg"
+      "width": 1600,
+      "height": 865,
+      "web": "./images/web/ash02346-5694e438.webp",
+      "full": null
     },
     {
       "slug": "ash02373",
@@ -26,10 +25,10 @@
         "tiger",
         "wildlife"
       ],
-      "filename": "ASH02373.jpg",
-      "previewSrc": "./images/low-res/ASH02373.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH02373.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH02373.jpg"
+      "width": 1600,
+      "height": 1280,
+      "web": "./images/web/ash02373-d85c688a.webp",
+      "full": null
     },
     {
       "slug": "20211211-101627",
@@ -39,10 +38,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211211_101627.jpg",
-      "previewSrc": "./images/low-res/20211211_101627.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211211_101627.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211211_101627.jpg"
+      "width": 1600,
+      "height": 781,
+      "web": "./images/web/20211211-101627-9b970ab8.webp",
+      "full": null
     },
     {
       "slug": "20211211-182845",
@@ -52,10 +51,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211211_182845.jpg",
-      "previewSrc": "./images/low-res/20211211_182845.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211211_182845.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211211_182845.jpg"
+      "width": 1600,
+      "height": 920,
+      "web": "./images/web/20211211-182845-aaf7ddcf.webp",
+      "full": null
     },
     {
       "slug": "20211212-100019",
@@ -65,10 +64,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211212_100019.jpg",
-      "previewSrc": "./images/low-res/20211212_100019.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211212_100019.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211212_100019.jpg"
+      "width": 1600,
+      "height": 1000,
+      "web": "./images/web/20211212-100019-882bc25d.webp",
+      "full": null
     },
     {
       "slug": "20211212-123740",
@@ -78,10 +77,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211212_123740.jpg",
-      "previewSrc": "./images/low-res/20211212_123740.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211212_123740.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211212_123740.jpg"
+      "width": 1322,
+      "height": 1600,
+      "web": "./images/web/20211212-123740-a4758ef7.webp",
+      "full": null
     },
     {
       "slug": "20211212-175127",
@@ -91,10 +90,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211212_175127.jpg",
-      "previewSrc": "./images/low-res/20211212_175127.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211212_175127.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211212_175127.jpg"
+      "width": 1600,
+      "height": 962,
+      "web": "./images/web/20211212-175127-b0ade234.webp",
+      "full": null
     },
     {
       "slug": "20211212-180203",
@@ -106,10 +105,10 @@
         "goa",
         "travel"
       ],
-      "filename": "20211212_180203.jpg",
-      "previewSrc": "./images/low-res/20211212_180203.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211212_180203.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211212_180203.jpg"
+      "width": 1600,
+      "height": 637,
+      "web": "./images/web/20211212-180203-a90bb908.webp",
+      "full": null
     },
     {
       "slug": "20211214-160612-2",
@@ -119,10 +118,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211214_160612-2.jpg",
-      "previewSrc": "./images/low-res/20211214_160612-2.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211214_160612-2.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211214_160612-2.jpg"
+      "width": 1600,
+      "height": 786,
+      "web": "./images/web/20211214-160612-2-109588a2.webp",
+      "full": null
     },
     {
       "slug": "20211214-160612",
@@ -132,10 +131,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20211214_160612.jpg",
-      "previewSrc": "./images/low-res/20211214_160612.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20211214_160612.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20211214_160612.jpg"
+      "width": 1600,
+      "height": 1200,
+      "web": "./images/web/20211214-160612-2809d085.webp",
+      "full": null
     },
     {
       "slug": "20220314-173238",
@@ -145,10 +144,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20220314_173238.jpg",
-      "previewSrc": "./images/low-res/20220314_173238.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20220314_173238.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20220314_173238.jpg"
+      "width": 1281,
+      "height": 1600,
+      "web": "./images/web/20220314-173238-0144d4f0.webp",
+      "full": null
     },
     {
       "slug": "20220427-200606",
@@ -158,10 +157,10 @@
       "tags": [
         "phone"
       ],
-      "filename": "20220427_200606.jpg",
-      "previewSrc": "./images/low-res/20220427_200606.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/20220427_200606.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/20220427_200606.jpg"
+      "width": 1200,
+      "height": 1600,
+      "web": "./images/web/20220427-200606-374fdf10.webp",
+      "full": null
     },
     {
       "slug": "ash03049",
@@ -172,10 +171,10 @@
         "wildlife",
         "nature"
       ],
-      "filename": "ASH03049.jpg",
-      "previewSrc": "./images/low-res/ASH03049.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03049.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03049.jpg"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash03049-5531edfd.webp",
+      "full": null
     },
     {
       "slug": "ash03547-3",
@@ -185,10 +184,10 @@
       "tags": [
         "adventure"
       ],
-      "filename": "ASH03547-3.jpg",
-      "previewSrc": "./images/low-res/ASH03547-3.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03547-3.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03547-3.jpg"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash03547-3-7e32160f.webp",
+      "full": null
     },
     {
       "slug": "ash03620",
@@ -198,10 +197,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH03620.jpg",
-      "previewSrc": "./images/low-res/ASH03620.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03620.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03620.jpg"
+      "width": 1600,
+      "height": 1067,
+      "web": "./images/web/ash03620-748d62e3.webp",
+      "full": null
     },
     {
       "slug": "ash03648",
@@ -211,10 +210,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH03648.jpg",
-      "previewSrc": "./images/low-res/ASH03648.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03648.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03648.jpg"
+      "width": 811,
+      "height": 1600,
+      "web": "./images/web/ash03648-2fde350c.webp",
+      "full": null
     },
     {
       "slug": "ash03655-crop",
@@ -226,10 +225,10 @@
         "road",
         "featured"
       ],
-      "filename": "ASH03655-crop.JPG",
-      "previewSrc": "./images/low-res/ASH03655-crop.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03655-crop.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03655-crop.JPG"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash03655-crop-311a0e27.webp",
+      "full": null
     },
     {
       "slug": "ash03890",
@@ -239,10 +238,10 @@
       "tags": [
         "adventure"
       ],
-      "filename": "ASH03890.JPG",
-      "previewSrc": "./images/low-res/ASH03890.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03890.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03890.JPG"
+      "width": 1067,
+      "height": 1600,
+      "web": "./images/web/ash03890-82a63304.webp",
+      "full": null
     },
     {
       "slug": "ash03963",
@@ -253,10 +252,10 @@
         "landscape",
         "nature"
       ],
-      "filename": "ASH03963.JPG",
-      "previewSrc": "./images/low-res/ASH03963.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH03963.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH03963.JPG"
+      "width": 1067,
+      "height": 1600,
+      "web": "./images/web/ash03963-448e8027.webp",
+      "full": null
     },
     {
       "slug": "ash04012",
@@ -267,10 +266,10 @@
         "wildlife",
         "nature"
       ],
-      "filename": "ASH04012.JPG",
-      "previewSrc": "./images/low-res/ASH04012.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04012.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04012.JPG"
+      "width": 1067,
+      "height": 1600,
+      "web": "./images/web/ash04012-e0479c8f.webp",
+      "full": null
     },
     {
       "slug": "ash04151",
@@ -280,10 +279,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH04151.JPG",
-      "previewSrc": "./images/low-res/ASH04151.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04151.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04151.JPG"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash04151-3de52a83.webp",
+      "full": null
     },
     {
       "slug": "ash04307",
@@ -293,10 +292,10 @@
       "tags": [
         "adventure"
       ],
-      "filename": "ASH04307.JPG",
-      "previewSrc": "./images/low-res/ASH04307.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04307.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04307.JPG"
+      "width": 1600,
+      "height": 1067,
+      "web": "./images/web/ash04307-858eac83.webp",
+      "full": null
     },
     {
       "slug": "ash04692",
@@ -307,10 +306,10 @@
         "landscape",
         "nature"
       ],
-      "filename": "ASH04692.jpg",
-      "previewSrc": "./images/low-res/ASH04692.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04692.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04692.jpg"
+      "width": 807,
+      "height": 1600,
+      "web": "./images/web/ash04692-c78a621f.webp",
+      "full": null
     },
     {
       "slug": "ash04718",
@@ -320,10 +319,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH04718.JPG",
-      "previewSrc": "./images/low-res/ASH04718.JPG",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04718.JPG",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04718.JPG"
+      "width": 1200,
+      "height": 1600,
+      "web": "./images/web/ash04718-5712e613.webp",
+      "full": null
     },
     {
       "slug": "ash04929",
@@ -333,10 +332,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH04929.jpg",
-      "previewSrc": "./images/low-res/ASH04929.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04929.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04929.jpg"
+      "width": 1090,
+      "height": 1600,
+      "web": "./images/web/ash04929-1ea2a3d0.webp",
+      "full": null
     },
     {
       "slug": "ash04955",
@@ -347,10 +346,10 @@
         "wildlife",
         "nature"
       ],
-      "filename": "ASH04955.jpg",
-      "previewSrc": "./images/low-res/ASH04955.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04955.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04955.jpg"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash04955-9dfac4e8.webp",
+      "full": null
     },
     {
       "slug": "ash04976",
@@ -360,10 +359,10 @@
       "tags": [
         "adventure"
       ],
-      "filename": "ASH04976.jpg",
-      "previewSrc": "./images/low-res/ASH04976.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH04976.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH04976.jpg"
+      "width": 1600,
+      "height": 896,
+      "web": "./images/web/ash04976-4fb78ea1.webp",
+      "full": null
     },
     {
       "slug": "ash05056",
@@ -374,10 +373,10 @@
         "landscape",
         "nature"
       ],
-      "filename": "ASH05056.jpg",
-      "previewSrc": "./images/low-res/ASH05056.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH05056.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH05056.jpg"
+      "width": 1271,
+      "height": 1600,
+      "web": "./images/web/ash05056-1e28da7c.webp",
+      "full": null
     },
     {
       "slug": "ash05075",
@@ -387,10 +386,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH05075.jpg",
-      "previewSrc": "./images/low-res/ASH05075.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH05075.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH05075.jpg"
+      "width": 1067,
+      "height": 1600,
+      "web": "./images/web/ash05075-1ae15e8a.webp",
+      "full": null
     },
     {
       "slug": "ash05621-2",
@@ -401,10 +400,10 @@
         "landscape",
         "nature"
       ],
-      "filename": "ASH05621-2.jpg",
-      "previewSrc": "./images/low-res/ASH05621-2.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH05621-2.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH05621-2.jpg"
+      "width": 1600,
+      "height": 588,
+      "web": "./images/web/ash05621-2-d0713361.webp",
+      "full": null
     },
     {
       "slug": "ash05626",
@@ -414,10 +413,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH05626.jpg",
-      "previewSrc": "./images/low-res/ASH05626.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH05626.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH05626.jpg"
+      "width": 1600,
+      "height": 518,
+      "web": "./images/web/ash05626-4987431e.webp",
+      "full": null
     },
     {
       "slug": "ash05835",
@@ -427,10 +426,10 @@
       "tags": [
         "adventure"
       ],
-      "filename": "ASH05835.jpg",
-      "previewSrc": "./images/low-res/ASH05835.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH05835.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH05835.jpg"
+      "width": 1600,
+      "height": 1000,
+      "web": "./images/web/ash05835-c4228162.webp",
+      "full": null
     },
     {
       "slug": "ash06363",
@@ -441,10 +440,10 @@
         "wildlife",
         "nature"
       ],
-      "filename": "ASH06363.jpg",
-      "previewSrc": "./images/low-res/ASH06363.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06363.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06363.jpg"
+      "width": 1600,
+      "height": 683,
+      "web": "./images/web/ash06363-9374e8d7.webp",
+      "full": null
     },
     {
       "slug": "ash06431",
@@ -454,10 +453,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH06431.jpg",
-      "previewSrc": "./images/low-res/ASH06431.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06431.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06431.jpg"
+      "width": 900,
+      "height": 1600,
+      "web": "./images/web/ash06431-ae93e013.webp",
+      "full": null
     },
     {
       "slug": "ash06438-2",
@@ -468,10 +467,10 @@
         "landscape",
         "nature"
       ],
-      "filename": "ASH06438-2.jpg",
-      "previewSrc": "./images/low-res/ASH06438-2.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06438-2.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06438-2.jpg"
+      "width": 900,
+      "height": 1600,
+      "web": "./images/web/ash06438-2-dadb83eb.webp",
+      "full": null
     },
     {
       "slug": "ash06840",
@@ -481,10 +480,10 @@
       "tags": [
         "adventure"
       ],
-      "filename": "ASH06840.jpg",
-      "previewSrc": "./images/low-res/ASH06840.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06840.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06840.jpg"
+      "width": 1600,
+      "height": 923,
+      "web": "./images/web/ash06840-c63d2aca.webp",
+      "full": null
     },
     {
       "slug": "ash06899",
@@ -494,10 +493,10 @@
       "tags": [
         "nature"
       ],
-      "filename": "ASH06899.jpg",
-      "previewSrc": "./images/low-res/ASH06899.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06899.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06899.jpg"
+      "width": 1065,
+      "height": 1600,
+      "web": "./images/web/ash06899-ad9fa335.webp",
+      "full": null
     },
     {
       "slug": "ash06941",
@@ -508,10 +507,10 @@
         "wildlife",
         "nature"
       ],
-      "filename": "ASH06941.jpg",
-      "previewSrc": "./images/low-res/ASH06941.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06941.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06941.jpg"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash06941-a7db0726.webp",
+      "full": null
     },
     {
       "slug": "ash06964",
@@ -522,10 +521,10 @@
         "landscape",
         "nature"
       ],
-      "filename": "ASH06964.jpg",
-      "previewSrc": "./images/low-res/ASH06964.jpg",
-      "fullResSrc": "https://img.sashraf.in/photos/ASH06964.jpg",
-      "downloadSrc": "https://img.sashraf.in/photos-watermarked/ASH06964.jpg"
+      "width": 1600,
+      "height": 900,
+      "web": "./images/web/ash06964-f3afdcc9.webp",
+      "full": null
     }
   ]
 }

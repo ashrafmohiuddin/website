@@ -1,7 +1,7 @@
 # Media checklist (add these later)
 
-Gallery photos go in `photos-drop/` with a row in `photos-drop/metadata.json` (see `PHOTOS.md`).  
-Lifestyle stills below still drop into `images/` (and `images/low-res/` if needed).  
+Gallery photos go in `photos/Done/` (see `photos/README.md`).  
+Lifestyle stills below drop into `images/`.  
 Replace the matching placeholder on each page when ready.
 
 ## Main page (`index.html`)

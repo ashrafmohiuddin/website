@@ -3,30 +3,16 @@
 **/.DS_Store
 Thumbs.db
 
-# Edited Lightroom exports — keep the folder + metadata, ignore dropped files
-photos-drop/*
-!photos-drop/.gitkeep
-!photos-drop/metadata.json
+# Photo pipeline (see photos/README.md)
+photos/Done/*
+!photos/Done/.gitkeep
+photos/r2.env
 
-# Legacy inbox name (do not use)
-photos-inbox/*
-
-# Pipeline outputs: full-res originals (local fallback / R2 source)
+# Old pipeline folders, kept out of Git until deleted locally
+photos-drop/
 images/*.jpg
 images/*.jpeg
-images/*.png
 images/*.JPG
 images/*.JPEG
-images/*.PNG
-images/*.webp
-images/*.WEBP
-
-# Watermarked full-res downloads — serve from R2 (img.sashraf.in)
-images/watermarked/*
-!images/watermarked/.gitkeep
-
-# Keep in git (do not ignore):
-#   images/low-res/     gallery previews (commit after processing)
-#   data/photos.manifest.json
-#   photos-drop/metadata.json
-#   images/other/       non-gallery assets
+images/*.png
+images/watermarked/

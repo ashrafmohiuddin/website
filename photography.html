@@ -547,42 +547,18 @@
       renderBatch();
     }
 
-    function photoSources(photo) {
-      const name = photo.filename || "";
-      return [
-        photo.previewSrc,
-        name ? `./images/low-res/${name}` : null,
-        name ? `./images/${name}` : null,
-        photo.fullResSrc,
-        photo.downloadSrc
-      ].filter(Boolean).filter((url, i, arr) => arr.indexOf(url) === i);
-    }
+    // Grid uses the small web copy from Git; the lightbox upgrades to the watermarked R2 copy.
+    const webSrc = (photo) => photo.web || photo.previewSrc;
+    const fullSrc = (photo) => photo.full || photo.fullResSrc || webSrc(photo);
 
-    function setImageWithFallback(img, sources, onDone) {
-      let index = 0;
-
-      function tryNext() {
-        if (index >= sources.length) {
-          img.classList.remove("is-loading");
-          img.classList.add("is-error");
-          if (onDone) onDone(false);
-          return;
-        }
-
-        const url = sources[index++];
-        img.classList.add("is-loading");
-        img.classList.remove("is-error");
-
-        img.onload = () => {
-          img.classList.remove("is-loading");
-          if (onDone) onDone(true);
-        };
-
-        img.onerror = () => tryNext();
-        img.src = url;
-      }
-
-      tryNext();
+    const prefetched = new Set();
+    function prefetchFull(photo) {
+      const url = photo && fullSrc(photo);
+      if (!url || prefetched.has(url)) return;
+      prefetched.add(url);
+      const img = new Image();
+      img.decoding = "async";
+      img.src = url;
     }
 
     function createPhotoEl(photo, index) {
@@ -594,12 +570,23 @@
       img.alt = photo.alt || photo.title || "";
       img.loading = "lazy";
       img.decoding = "async";
-      setImageWithFallback(img, photoSources(photo), (ok) => {
-        if (!ok) return;
+      if (photo.width && photo.height) {
+        img.width = photo.width;
+        img.height = photo.height;
+        if (photo.width / photo.height >= 1.25) el.classList.add("wide");
+      }
+      img.classList.add("is-loading");
+      img.onload = () => {
+        img.classList.remove("is-loading");
         const w = img.naturalWidth;
         const h = img.naturalHeight;
         if (w && h && w / h >= 1.25) el.classList.add("wide");
-      });
+      };
+      img.onerror = () => {
+        img.classList.remove("is-loading");
+        img.classList.add("is-error");
+      };
+      img.src = webSrc(photo);
 
       const caption = document.createElement("div");
       caption.className = "photo-caption";
@@ -609,6 +596,7 @@
 
       el.appendChild(img);
       el.appendChild(caption);
+      el.addEventListener("pointerenter", () => prefetchFull(photo), { once: true });
       el.addEventListener("click", () => openLightbox(index));
       return el;
     }
@@ -653,30 +641,25 @@
       const photo = filteredPhotos[lbIndex];
       if (!photo) return;
 
-      lbImage.classList.add("is-loading");
-      const sources = [
-        photo.fullResSrc,
-        photo.downloadSrc,
-        photo.filename ? `./images/${photo.filename}` : null,
-        photo.previewSrc
-      ].filter(Boolean).filter((url, i, arr) => arr.indexOf(url) === i);
-
-      setImageWithFallback(lbImage, sources, () => {
-        lbImage.classList.remove("is-loading");
-      });
+      // Show the web copy at once (already in cache from the grid), then swap in the full copy.
+      const full = fullSrc(photo);
+      const token = (lbImage.dataset.token = String(Date.now() + Math.random()));
+      lbImage.classList.remove("is-loading");
+      lbImage.src = webSrc(photo);
+      if (full && full !== lbImage.src) {
+        const hi = new Image();
+        hi.decoding = "async";
+        hi.onload = () => { if (lbImage.dataset.token === token) lbImage.src = full; };
+        hi.src = full;
+      }
 
       lbImage.alt = photo.alt || photo.title || "";
       lbTitle.textContent = photo.title || "";
       lbCounter.textContent = `${lbIndex + 1} / ${filteredPhotos.length}`;
 
-      const preload = (i) => {
-        if (i >= 0 && i < filteredPhotos.length) {
-          const img = new Image();
-          img.src = filteredPhotos[i].fullResSrc || filteredPhotos[i].previewSrc;
-        }
-      };
-      preload(lbIndex + 1);
-      preload(lbIndex - 1);
+      const n = filteredPhotos.length;
+      prefetchFull(filteredPhotos[(lbIndex + 1) % n]);
+      prefetchFull(filteredPhotos[(lbIndex - 1 + n) % n]);
     }
 
     function step(dir) {
